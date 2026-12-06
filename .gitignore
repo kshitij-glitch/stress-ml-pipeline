@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# macOS / OS
+.DS_Store
+
+# Secrets / environment
+.env
+.env.*
+*.pem
+*.key
+
+# Raw & processed datasets (large / local only; keep .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Per-user calibrated models (keep global_stress_model.joblib & .gitkeep)
+models/user_models/*
+!models/user_models/.gitkeep
